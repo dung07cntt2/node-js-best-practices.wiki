@@ -2,7 +2,7 @@
 This session is to share about mindsets and experience in how to organize/structure the source code with NodeJS for more effective and easỉe to maintain later.
 The experience is mentioned in some best practices shared by [Yoni Goldberg](https://goldbergyoni.com/) and other contributors.
 
-(Tài liệu này để share về quan điểm và kinh nghiệm trong việc làm thế nào để tổ chức source code cho hiệu quả và cho dễ dàng maitain sau này)
+**(Tài liệu này để share về quan điểm và kinh nghiệm trong việc làm thế nào để tổ chức source code cho hiệu quả và cho dễ dàng maitain sau này)**
 
 Đây là một số best practices cụ thể sẽ được đề cập trong nội dung này:
 - Project Structure Practices (về tổ chức source code)
@@ -23,6 +23,20 @@ The experience is mentioned in some best practices shared by [Yoni Goldberg](htt
 
 # Project Structure Practices
 1. Structure your solution by components
+
+   **How**
+   - Group to a folder or a dedicated codebase, and ensure that each unit is kept small and simple
+
+   **Advantages**
+   - Easy to maintain with a huge code
+   - Easy to realize the impact of the change on other dependent components
+   - Less risker
+   - Easier to scale-out when all the business units are not separated
+
+   **Example**
+
+
+
 2. Layer your components
 3. Wrap common utilities as npm packages
 4. Separate Express 'app' and 'server'
