@@ -116,3 +116,30 @@ if(user == null)
    - Cách giải quyết: thường thì phải khởi động lại app
 
 ### 4. Handling errors in a centralized place
+**Bad - handling errors within the middleware**
+```js
+// middleware handling the error directly, who will handle Cron jobs and testing errors?
+app.use((err, req, res, next) => {
+  logger.logError(err);
+  if (err.severity == errors.high) {
+    mailer.sendMail(configuration.adminMail, 'Critical error occured', err);
+  }
+  if (!err.isOperational) {
+    next(err);
+  }
+});
+```
+
+**Good**
+```js
+module.exports.handler = new errorHandler();
+
+function errorHandler() {
+  this.handleError = async (err) => {
+    await logger.logError(err);
+    await sendMailToAdminIfCritical;
+    await saveInOpsQueueIfCritical;
+    await determineIfOperationalError;
+  };
+}
+```
