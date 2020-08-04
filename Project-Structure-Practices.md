@@ -20,9 +20,11 @@
       - Component 4: util
       
 ### 2. Layer your components
-- Tổ chức thành các layer trong mỗi component.
-- Pattern layer phổ biến hay được sử dụng trong phát triển ứng dụng web là: web (UI), logic, and data access code
-- Example: MVC (Model - View - Controller)
+
+   **How**
+   - Tổ chức thành các layer trong mỗi component.
+   - Pattern layer phổ biến hay được sử dụng trong phát triển ứng dụng web là: web (UI), logic, and data access code
+   - Example: MVC (Model - View - Controller)
 
    **Advantage**
    - Dễ dàng để mock và thực thi test
