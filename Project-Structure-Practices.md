@@ -1,4 +1,4 @@
-# 1. Structure your solution by components
+### 1. Structure your solution by components
 
    **How**
    - Group to a folder or a dedicated codebase, and ensure that each unit is kept small and simple
@@ -17,9 +17,9 @@
       - Component 3: api (convert thumbnail api, ..)
       - Component 4: util
       
-# 2. Layer your components
+### 2. Layer your components
 
 
-# 3. Wrap common utilities as npm packages
-# 4. Separate Express 'app' and 'server'
-# 5. Use environment aware, secure and hierarchical config
+### 3. Wrap common utilities as npm packages
+### 4. Separate Express 'app' and 'server'
+### 5. Use environment aware, secure and hierarchical config
