@@ -10,7 +10,7 @@ This session is to share about mindsets and experience in how to organize/struct
 - Going To Production Practices
 - Security Practices
 
-Các best practices này được tổng hợp các tuyển chọn từ top content về solution được nhiều vote nhất, được share bởi Yoni Goldberg và các contributor khác.
+Các best practices này được tổng hợp các tuyển chọn từ top content về solution được nhiều vote nhất, được share bởi [Yoni Goldberg](https://goldbergyoni.com/) và các contributor khác.
 # [Project Structure Practices](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Project-Structure-Practices)
 1. [Structure your solution by components](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Project-Structure-Practices#1-structure-your-solution-by-components).
 2. [Layer your components](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Project-Structure-Practices#2-layer-your-components)
