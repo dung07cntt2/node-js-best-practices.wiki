@@ -93,6 +93,7 @@ request(app)
 
    **Advantage**
    - Tổ chức config theo cấp cây thừa kế giúp tìm kiếm và maintain dễ dàng với lượng config lớn
+
    **Example**
 ```
 {
