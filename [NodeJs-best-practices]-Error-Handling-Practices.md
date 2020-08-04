@@ -114,3 +114,5 @@ if(user == null)
       - Đọc một giá trị biến undefined
       - Lỗi rò rì hay vượt quá bộ nhớ
    - Cách giải quyết: thường thì phải khởi động lại app
+
+### 4. Handling errors in a centralized place
