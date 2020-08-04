@@ -10,10 +10,12 @@
    - Easier to scale-out when all the business units are not separated
 
    **Example**
-Trong một ứng dụng web, có thể chia components theo business logic:
+   Trong một ứng dụng web, có thể chia components theo business logic:
+
       - Component 1: tool (search, export, register, ...)
       - Component 2: batch (report-batch, download image batch, download video batch)
       - Component 3: api (convert thumbnail api, ..)
+      - Component 4: util
       
 # 2. Layer your components
 
