@@ -15,9 +15,8 @@
    Trong một ứng dụng web, có thể chia components theo business logic:
 
       - Component 1: tool (search, export, register, ...)
-      - Component 2: batch (report-batch, download image batch, download video batch)
+      - Component 2: batch (generate-report, migration, download image, download video)
       - Component 3: api (convert thumbnail api, ..)
-      - Component 4: util
       
 ### 2. Layer your components
 
