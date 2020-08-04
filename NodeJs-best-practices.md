@@ -22,25 +22,11 @@ The experience is mentioned in some best practices shared by [Yoni Goldberg](htt
 - Worked closely with Microsoft on building the local community of developers.
 
 # Project Structure Practices
-1. Structure your solution by components
-
-   **How**
-   - Group to a folder or a dedicated codebase, and ensure that each unit is kept small and simple
-
-   **Advantages**
-   - Easy to maintain with a huge code
-   - Easy to realize the impact of the change on other dependent components
-   - Less risker
-   - Easier to scale-out when all the business units are not separated
-
-   **Example**
-
-
-
-2. Layer your components
-3. Wrap common utilities as npm packages
-4. Separate Express 'app' and 'server'
-5. Use environment aware, secure and hierarchical config
+1. [Structure your solution by components](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#1-structure-your-solution-by-components).
+2. [Layer your components](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#2-layer-your-components)
+3. [Wrap common utilities as npm packages](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#3-wrap-common-utilities-as-npm-packages)
+4. [Separate Express 'app' and 'server'](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#4-separate-express-app-and-server)
+5. [Use environment aware, secure and hierarchical config](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#5-use-environment-aware-secure-and-hierarchical-config)
 
 # Reference
 https://github.com/goldbergyoni/nodebestpractices
