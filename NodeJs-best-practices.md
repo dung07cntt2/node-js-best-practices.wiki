@@ -1,5 +1,4 @@
-# NodeJS best practices
-## Overview
+# Overview
 This session is to share about mindsets and experience in how to organize/structure the source code with NodeJS for more effective and easỉe to maintain later.
 The experience is mentioned in some best practices shared by [Yoni Goldberg](https://goldbergyoni.com/) and other contributors.
 
@@ -22,8 +21,12 @@ The experience is mentioned in some best practices shared by [Yoni Goldberg](htt
 - A speaker in the largest conferences
 - Worked closely with Microsoft on building the local community of developers.
 
-## Project Structure Practices
-- 
+# Project Structure Practices
+1. Structure your solution by components
+2. Layer your components
+3. Wrap common utilities as npm packages
+4. Separate Express 'app' and 'server'
+5. Use environment aware, secure and hierarchical config
 
 # Reference
 https://github.com/goldbergyoni/nodebestpractices
