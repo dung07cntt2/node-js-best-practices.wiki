@@ -27,19 +27,8 @@ Các best practices này được tổng hợp các tuyển chọn từ 
    - Không nên lạm dụng việc tạo ra quá nhiều kiểu error.
 
 3. Distinguish operational vs programmer errors (phân biệt lỗi vận hành và lỗi về lập trình)
-- Phân biệt hai loại lỗi sau sẽ giảm được rủi ro app bị donwntime và tránh crazy bugs.
-- Lỗi vận hành:
-   - Đề cập đến các lỗi thiên về tình huống.
-   - Ví dụ:
-      - Truy vấn một số dịch vụ HTTP không thành công do sự cố kết nối
-      - API nhận được đầu vào không hợp lệ
-   - Cách giải quyết: tương đối dễ xử lý - thông thường chỉ cần log lại thông tin lỗi là đủ
-- Lỗi lập trình:
-   - Đề cập đến các trường hợp bạn không biết tại sao và đôi khi xảy ra lỗi, thường thì gặp mã lỗi không xác định (unknow code failures)
-   - Ví dụ:
-      - Đọc một giá trị biến undefined
-      - Lỗi rò rì hay vượt quá bộ nhớ
-   - Cách giải quyết: thường thì phải khởi động lại app
+
+[Read more](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Error-Handling-Practices#3-distinguish-operational-vs-programmer-errors-ph%C3%A2n-bi%C3%AA%CC%A3t-l%C3%B4%CC%83i-v%E1%BA%ADn-ha%CC%80nh-va%CC%80-l%C3%B4%CC%83i-v%C3%AA%CC%80-l%C3%A2%CC%A3p-tri%CC%80nh)
 
 # Reference
 - https://github.com/goldbergyoni/nodebestpractices
