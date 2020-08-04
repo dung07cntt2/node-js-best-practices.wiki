@@ -18,6 +18,16 @@ Các best practices này được tổng hợp các tuyển chọn từ 
 4. [Separate Express 'app' and 'server'](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#4-separate-express-app-and-server)
 5. [Use environment aware, secure and hierarchical config](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#5-use-environment-aware-secure-and-hierarchical-config)
 
+# Error Handling Practices
+1. Should use promise or asyn-await to make code cleaner
+   - Avoid using callbacks. Bởi vì sử dụng callbacks dễ tạo ra nhiều callback lồng nhau, rất khó để đọc và maintain
+2. Use only the built-in Error object
+   - Các developer có thể throw lỗi ra dưới dạng 1 string hay một kiểu error được customize. Nhằm đảm bảo sự thống nhất về các loại lỗi được throw ra, developer nên tạo ra một kiểu Error thống nhất trong toàn bộ dự án. 
+   - Có thể tạo ra AppError dành cho các lỗi ở mức độ ứng dụng. Hoặc các lỗi về Database (DbError), lỗi khi gọi http (HttpError)
+   - Không nên lạm dụng việc tạo ra quá nhiều kiểu error.
+
+[Example](https://github.com/dung07cntt2/node-js-best-practices/wiki/Error-Handling-Practices)
+
 # Reference
 - https://github.com/goldbergyoni/nodebestpractices
 - Short introduction about Yoni Goldberg
