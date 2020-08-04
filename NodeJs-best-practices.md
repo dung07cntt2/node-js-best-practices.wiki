@@ -10,15 +10,6 @@ This session is to share about mindsets and experience in how to organize/struct
 - Going To Production Practices
 - Security Practices
 
-## Short introduction about Yoni Goldberg
-- Begin as a developer at Hi-Tech company for two years
-- Become independent developer: 12 hours every day
-- A master the art of crafting great enterprise (organizational) software
-- Technologies are sharp software design skills, Microsoft.NET, front end development with JavaScript and SharePoint.
-- Consult and develop for the largest enterprises and prominent startup in my country of resident
-- A speaker in the largest conferences
-- Worked closely with Microsoft on building the local community of developers.
-
 # Project Structure Practices
 1. [Structure your solution by components](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#1-structure-your-solution-by-components).
 2. [Layer your components](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#2-layer-your-components)
@@ -27,5 +18,12 @@ This session is to share about mindsets and experience in how to organize/struct
 5. [Use environment aware, secure and hierarchical config](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#5-use-environment-aware-secure-and-hierarchical-config)
 
 # Reference
-https://github.com/goldbergyoni/nodebestpractices
-
+- https://github.com/goldbergyoni/nodebestpractices
+- Short introduction about Yoni Goldberg
+   - Begin as a developer at Hi-Tech company for two years
+   - Become independent developer: 12 hours every day
+   - A master the art of crafting great enterprise (organizational) software
+   - Technologies are sharp software design skills, Microsoft.NET, front end development with JavaScript and SharePoint.
+   - Consult and develop for the largest enterprises and prominent startup in my country of resident
+   - A speaker in the largest conferences
+   - Worked closely with Microsoft on building the local community of developers.
