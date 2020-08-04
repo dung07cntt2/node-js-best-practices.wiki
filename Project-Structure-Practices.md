@@ -32,7 +32,8 @@
    **Disadvantage**
    - API developers có xu hướng mix các Web objects vào các layer khác bằng cách để object của layer Web (Express req, res) trong business logic va layer data. => Điều này làm cho việc mock va test sẽ khó hơn. Vì các web object này không được truy cập bởi testing code, CRON jobs và các hàm khác không thuộc Express.
 
-
+Demo
+![Use context object to solve mixing Web objects into Bussiness logic and DAL](https://github.com/dung07cntt2/node-js-best-practices/blob/master/images/keepexpressinweb.gif)
 
 ### 3. Wrap common utilities as npm packages
 ### 4. Separate Express 'app' and 'server'
