@@ -1,1 +1,1 @@
-Welcome to the node-js-best-practices wiki!
+- [NodeJs best practices](https://github.com/dung07cntt2/node-js-best-practices/wiki/NodeJs-best-practices)
