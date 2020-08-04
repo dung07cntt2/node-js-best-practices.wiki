@@ -30,6 +30,8 @@ Các best practices này được tổng hợp các tuyển chọn từ 
 
 [Read more](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Error-Handling-Practices#3-distinguish-operational-vs-programmer-errors-ph%C3%A2n-bi%C3%AA%CC%A3t-l%C3%B4%CC%83i-v%E1%BA%ADn-ha%CC%80nh-va%CC%80-l%C3%B4%CC%83i-v%C3%AA%CC%80-l%C3%A2%CC%A3p-tri%CC%80nh)
 
+4. [Handling errors in a centralized place](https://github.com/dung07cntt2/node-js-best-practices/wiki/%5BNodeJs-best-practices%5D-Error-Handling-Practices)
+
 # Reference
 - https://github.com/goldbergyoni/nodebestpractices
 - Short introduction about Yoni Goldberg
