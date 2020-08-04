@@ -19,7 +19,7 @@ Các best practices này được tổng hợp các tuyển chọn từ 
 5. [Use environment aware, secure and hierarchical config](https://github.com/dung07cntt2/node-js-best-practices/wiki/Project-Structure-Practices#5-use-environment-aware-secure-and-hierarchical-config)
 
 # Error Handling Practices
-1. Should use promise or asyn-await to make code cleaner
+1. Should use promise or asyn-await
    - Avoid using callbacks. Bởi vì sử dụng callbacks dễ tạo ra nhiều callback lồng nhau, rất khó để đọc và maintain
 2. Use only the built-in Error object
    - Các developer có thể throw lỗi ra dưới dạng 1 string hay một kiểu error được customize. Nhằm đảm bảo sự thống nhất về các loại lỗi được throw ra, developer nên tạo ra một kiểu Error thống nhất trong toàn bộ dự án. 
