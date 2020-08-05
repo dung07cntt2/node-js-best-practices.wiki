@@ -37,6 +37,7 @@ try {
 ```
 Result of the execution:
 ![error when starting curly brace at new line](https://github.com/dung07cntt2/node-js-best-practices/blob/master/images/start-curly-brace-new-line-error.png)
+
 Bởi vì dấu ; được tự động thêm vào cuối mỗi dòng, code khi thực thi được hiểu tương tự như sau:
 ```js
 function test()
@@ -55,6 +56,8 @@ try {
 }
 ```
 
-
 [Read more: "Why do results vary based on curly brace placement?" (StackOverflow)
 ](https://stackoverflow.com/questions/3641519/why-does-a-results-vary-based-on-curly-brace-placement)
+
+### Avoid anonymous functions (Tránh những function ẩn danh)
+Lý do: Trong trường hợp chúng ta cần kiểm tra vấn đề về memory khi chạy một ứng dụng nào đó, nếu xuất hiện trong memory snapshot đang có 1 function ẩn danh chiếm dụng vùng nhớ thì sẽ khó khăn trong việc xác định được đó là từ function gì.
