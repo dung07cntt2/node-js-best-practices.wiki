@@ -61,5 +61,7 @@ try {
 
 ### Avoid anonymous functions (Tránh những function ẩn danh)
 Lý do: Trong trường hợp chúng ta cần kiểm tra vấn đề về memory khi chạy một ứng dụng nào đó, nếu xuất hiện trong memory snapshot đang có 1 function ẩn danh chiếm dụng vùng nhớ thì sẽ khó khăn trong việc xác định được đó là từ function gì.
+
 Hình ảnh 1 memory snapshot:
+
 ![memory snapshot](https://github.com/dung07cntt2/node-js-best-practices/blob/master/images/dbgdiag_mem_managedtypesreport_pathstoroot.png)
