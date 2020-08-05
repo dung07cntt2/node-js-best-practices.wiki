@@ -17,7 +17,9 @@ function someFunction()
 }
 ```
 Lý do: vì việc bắt đầu dấu ngoặc nhọn ở một dòng mới có thể gây ra lỗi không mong đợi khi thực thi chương trình ở ví dụ sau:
+
 ```js
+// Avoid
 function test()
 {
   return
@@ -35,6 +37,24 @@ try {
 ```
 Result of the execution:
 ![error when starting curly brace at new line](https://github.com/dung07cntt2/node-js-best-practices/blob/master/images/start-curly-brace-new-line-error.png)
+Bởi vì dấu ; được tự động thêm vào cuối mỗi dòng, code khi thực thi được hiểu tương tự như sau:
+```js
+function test()
+{
+  return;
+  { /* <--- curly brace on new line */
+    javascript: "fantastic"
+  };
+}
+
+var r = test();
+try {
+  alert(r.javascript); // does this work...?
+} catch (e) {
+  alert('no - it broke: ' + typeof r);
+}
+```
+
 
 [Read more: "Why do results vary based on curly brace placement?" (StackOverflow)
 ](https://stackoverflow.com/questions/3641519/why-does-a-results-vary-based-on-curly-brace-placement)
