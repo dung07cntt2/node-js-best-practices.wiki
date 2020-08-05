@@ -36,6 +36,7 @@ try {
 }
 ```
 Result of the execution:
+
 ![error when starting curly brace at new line](https://github.com/dung07cntt2/node-js-best-practices/blob/master/images/start-curly-brace-new-line-error.png)
 
 Bởi vì dấu ; được tự động thêm vào cuối mỗi dòng, code khi thực thi được hiểu tương tự như sau:
