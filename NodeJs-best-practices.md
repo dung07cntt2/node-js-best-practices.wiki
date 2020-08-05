@@ -33,9 +33,44 @@ Các best practices này được tổng hợp các tuyển chọn từ 
 
 # Code Style Practices
 - Coding standard: ESlint
-- Format code styles: [prettier](https://www.npmjs.com/package/prettier), [js-beautify](https://www.npmjs.com/package/js-beautify)
-- Extension of ESlint: https://www.npmjs.com/package/eslint-plugin-node, https://www.npmjs.com/package/eslint-plugin-node
+- Format code styles:
+   - [prettier](https://www.npmjs.com/package/prettier), [js-beautify](https://www.npmjs.com/package/js-beautify)
+- [eslint-plugin-security](https://www.npmjs.com/package/eslint-plugin-security): giúp phát hiện được các vấn đề trong source code mà có khả năng bị tấn công hoặc gây ra lỗi không mong muốn.
+- Dấu ngoặc nhọn mở '{' nên bắt đầu trên cùng một dòng)
+```js
+// Do
+function someFunction() {
+  // code block
+}
 
+// Avoid
+function someFunction()
+{
+  // cod
+}
+```
+Lý do: vì việc bắt đầu dấu ngoặc nhọn ở một dòng mới có thể gây ra lỗi không mong đợi khi thực thi chương trình ở ví dụ sau:
+```js
+function test()
+{
+  return
+  { /* <--- curly brace on new line */
+    javascript: "fantastic"
+  };
+}
+
+var r = test();
+try {
+  alert(r.javascript); // does this work...?
+} catch (e) {
+  alert('no - it broke: ' + typeof r);
+}
+```
+Result of the execution:
+
+
+[Read more: "Why do results vary based on curly brace placement?" (StackOverflow)
+](https://stackoverflow.com/questions/3641519/why-does-a-results-vary-based-on-curly-brace-placement)
 
 # Reference
 - https://github.com/goldbergyoni/nodebestpractices
